@@ -18,9 +18,8 @@ const main = async (): Promise<void> => {
 
     process.stdout.write("Response: ");
 
-    for await (const chunk of responseStream) {
+    for await (const chunk of responseStream)
       if (chunk.text) process.stdout.write(chunk.text);
-    }
 
     console.log("\n");
   } catch (error) {
